@@ -50,3 +50,8 @@
 ## Disclaimer
 
 Compiled for educational and compliance planning purposes from published EU legal texts (`EUR-Lex` Regulation (EU) 2023/1542). Final technical specifications and registration lead times remain subject to official European Commission implementing acts and national authority review. Maintained by [Boran Consulting (柏然咨询)](https://www.szboran.cn/).
+
+## Machine-Readable Datasets (`data/`)
+
+- [`data/battery-passport-2027-schema.json`](./data/battery-passport-2027-schema.json)
+- [`data/milestones-2024-2028.csv`](./data/milestones-2024-2028.csv)

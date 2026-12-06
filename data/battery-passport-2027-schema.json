@@ -1,0 +1,122 @@
+{
+  "regulation": "Regulation (EU) 2023/1542",
+  "mandatory_passport_date": "2027-02-18",
+  "source_url": "https://www.szboran.cn/en/eu-battery-passport-2027/",
+  "interactive_checker": "https://www.szboran.cn/en/battery-passport-checker/",
+  "categories": [
+    {
+      "category": "EV",
+      "name": "Electric Vehicle Batteries",
+      "passport_required": true,
+      "threshold": "All capacities",
+      "epr_required": true,
+      "examples": [
+        "EV traction pack",
+        "PHEV high-voltage battery"
+      ]
+    },
+    {
+      "category": "LMT",
+      "name": "Light Means of Transport Batteries",
+      "passport_required": true,
+      "threshold": "All capacities (<= 25 kg)",
+      "epr_required": true,
+      "examples": [
+        "E-bike",
+        "E-scooter",
+        "Electric moped"
+      ]
+    },
+    {
+      "category": "Industrial > 2 kWh",
+      "name": "Rechargeable Industrial Batteries > 2 kWh",
+      "passport_required": true,
+      "threshold": "> 2 kWh rechargeable",
+      "epr_required": true,
+      "examples": [
+        "Balcony solar storage",
+        "Home ESS",
+        "Portable power station > 2 kWh",
+        "AGV / forklift pack"
+      ]
+    },
+    {
+      "category": "Industrial <= 2 kWh",
+      "name": "Industrial Batteries <= 2 kWh or Non-Rechargeable",
+      "passport_required": false,
+      "threshold": "<= 2 kWh",
+      "epr_required": true,
+      "examples": [
+        "Small UPS",
+        "Compact industrial pack"
+      ]
+    },
+    {
+      "category": "Portable",
+      "name": "Portable Batteries (<= 5 kg)",
+      "passport_required": false,
+      "threshold": "Exempt from Art. 77 passport",
+      "epr_required": true,
+      "examples": [
+        "Power bank",
+        "Laptop",
+        "Smartphone",
+        "Cordless power tool"
+      ]
+    },
+    {
+      "category": "SLI",
+      "name": "Starting, Lighting and Ignition Batteries",
+      "passport_required": false,
+      "threshold": "Exempt from Art. 77 passport",
+      "epr_required": true,
+      "examples": [
+        "Automotive starter battery"
+      ]
+    }
+  ],
+  "annex_xiii_access_tiers": [
+    {
+      "tier": "public",
+      "audience": "General public & consumers",
+      "fields": [
+        "battery_identifier",
+        "manufacturer_id",
+        "manufacturing_place_and_date",
+        "battery_category",
+        "battery_mass_kg",
+        "rated_capacity_ah_wh",
+        "nominal_voltage_v",
+        "chemistry",
+        "carbon_footprint_performance_class",
+        "eu_declaration_of_conformity",
+        "separate_collection_symbol",
+        "extinguishing_agent"
+      ]
+    },
+    {
+      "tier": "legitimate_interest",
+      "audience": "Independent operators, repairers, remanufacturers, recyclers",
+      "fields": [
+        "detailed_composition_cathode_anode_electrolyte",
+        "part_numbers_and_spare_parts_sources",
+        "dismantling_and_disassembly_manuals",
+        "safety_measures_and_handling",
+        "bms_state_of_health_soh",
+        "cycle_life_and_capacity_fade",
+        "remaining_power_capability",
+        "negative_events_log"
+      ]
+    },
+    {
+      "tier": "regulators_and_notified_bodies",
+      "audience": "Market surveillance authorities, European Commission, Notified Bodies",
+      "fields": [
+        "full_test_reports",
+        "conformity_assessment_certificates",
+        "due_diligence_audit_verification",
+        "carbon_footprint_full_study_reference"
+      ]
+    }
+  ]
+}
