@@ -66,3 +66,14 @@ python3 scripts/check_battery_passport.py --list-categories
 ```
 
 Interactive web checker: https://www.szboran.cn/en/battery-passport-checker/
+
+## Aligned European & ISO Technical Standards
+
+| Standard / Specification | Compliance & Engineering Scope |
+|---|---|
+| **Regulation (EU) 2023/1542** (Art. 77 & Annex XIII) | Legal mandate effective **February 18, 2027** for EV, LMT (e-bike / e-scooter), and industrial batteries **> 2 kWh** (balcony solar storage, home ESS, portable power stations > 2 kWh). |
+| **DIN DKE SPEC 99100** | Structured Battery Passport data attribute specification (public, legitimate-interest repairer/recycler, and authority/notified-body access tiers). |
+| **CEN-CENELEC JTC 24 (EN 18216–EN 18223)** | Harmonized European standards for Digital Product Passport (DPP) identifiers, data carriers, registry resolvers, and API security. |
+| **ISO/IEC 15459** & **ISO/IEC 18004** | Per-unit Unique Identifier (UID) serialization and durable physical QR code carrier printed on the battery casing. |
+
+- 20 Hardware & Technical Deep-Dives (balcony solar, e-bikes, home ESS, marine/RV LiFePO4): https://www.szboran.cn/en/eu-battery-passport-2027/

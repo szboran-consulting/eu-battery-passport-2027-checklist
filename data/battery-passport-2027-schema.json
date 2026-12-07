@@ -118,5 +118,27 @@
         "carbon_footprint_full_study_reference"
       ]
     }
+  ],
+  "technical_standards": [
+    {
+      "standard": "Regulation (EU) 2023/1542 (Art. 77 & Annex XIII)",
+      "scope": "Mandatory Digital Battery Passport from Feb 18, 2027 for EV, LMT, and >2 kWh industrial batteries"
+    },
+    {
+      "standard": "DIN DKE SPEC 99100",
+      "scope": "Structured data attribute catalog (static manufacturer/chemistry/carbon footprint + dynamic SoH/cycle-count fields)"
+    },
+    {
+      "standard": "CEN-CENELEC JTC 24 (EN 18216–EN 18223)",
+      "scope": "Harmonized European Digital Product Passport (DPP) architecture, identifiers, resolvers, and interoperability"
+    },
+    {
+      "standard": "ISO/IEC 15459",
+      "scope": "Per-unit unique identifier (UID) serialization for individual battery packs"
+    },
+    {
+      "standard": "ISO/IEC 18004",
+      "scope": "Physical QR code data carrier linking hardware casing/nameplate to hosted passport URI"
+    }
   ]
 }
