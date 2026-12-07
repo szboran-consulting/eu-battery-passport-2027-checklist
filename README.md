@@ -55,3 +55,14 @@ Compiled for educational and compliance planning purposes from published EU lega
 
 - [`data/battery-passport-2027-schema.json`](./data/battery-passport-2027-schema.json)
 - [`data/milestones-2024-2028.csv`](./data/milestones-2024-2028.csv)
+## Python CLI Tool (Zero Dependencies)
+
+Check Regulation (EU) 2023/1542 Battery Passport applicability directly from the terminal:
+
+```bash
+python3 scripts/check_battery_passport.py --category industrial --kwh 2.048
+python3 scripts/check_battery_passport.py --category lmt --kwh 0.5 --json
+python3 scripts/check_battery_passport.py --list-categories
+```
+
+Interactive web checker: https://www.szboran.cn/en/battery-passport-checker/
