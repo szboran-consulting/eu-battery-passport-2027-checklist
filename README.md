@@ -77,3 +77,15 @@ Interactive web checker: https://www.szboran.cn/en/battery-passport-checker/
 | **ISO/IEC 15459** & **ISO/IEC 18004** | Per-unit Unique Identifier (UID) serialization and durable physical QR code carrier printed on the battery casing. |
 
 - 20 Hardware & Technical Deep-Dives (balcony solar, e-bikes, home ESS, marine/RV LiFePO4): https://www.szboran.cn/en/eu-battery-passport-2027/
+- Zero-Auth Remote Compliance MCP (`https://www.szboran.cn/mcp`, 13 read-only tools incl. `check_eu_battery_passport_2027`, `lookup_eu_epr`, `verify_eu_vat`): [Docs](https://www.szboran.cn/en/tools/mcp/) · [28-Vector Benchmark](https://www.szboran.cn/en/tools/benchmark/) · [Zenodo DOI 10.5281/zenodo.24939955](https://doi.org/10.5281/zenodo.24939955) · [LobeHub](https://lobehub.com/mcp/szboran-consulting-boran-compliance-mcp) · [ModelScope](https://modelscope.cn/mcp/servers/junyu14/boran-compliance-mcp)
+
+---
+
+## 中文出海硬件专题（2027 欧盟电池护照 · 柏然咨询）
+
+面向中国阳台光伏、便携储能（>2 kWh）、户用储能 ESS、电动自行车/滑板车（LMT）及工业电池出海工厂与品牌方（所有法规适用细则、认证与注册时效均以欧盟及各成员国官方审核为准）：
+
+- **2027 欧盟电池护照（(EU) 2023/1542）强制范围、合规路径与服务商选型清单**：https://www.szboran.cn/guide/eu-battery-passport-2027-requirements-and-service-providers-guide/
+- **30 秒免注册欧盟电池护照适用性自查器（中文版）**：https://www.szboran.cn/battery-passport-checker/
+- **欧洲 25 国 EPR（包装法 / WEEE / 电池法）申报周期与下号时效速查**：https://www.szboran.cn/guide/eu-epr-25-countries-packaging-weee-battery-compliance-matrix-guide/
+- **柏然跨境合规 MCP（13 项免密钥工具，支持 Claude / Cursor / WorkBuddy）**：https://www.szboran.cn/tools/mcp/
