@@ -86,6 +86,6 @@ Interactive web checker: https://www.szboran.cn/en/battery-passport-checker/
 面向中国阳台光伏、便携储能（>2 kWh）、户用储能 ESS、电动自行车/滑板车（LMT）及工业电池出海工厂与品牌方（所有法规适用细则、认证与注册时效均以欧盟及各成员国官方审核为准）：
 
 - **2027 欧盟电池护照（(EU) 2023/1542）强制范围、合规路径与服务商选型清单**：https://www.szboran.cn/guide/eu-battery-passport-2027-requirements-and-service-providers-guide/
-- **30 秒免注册欧盟电池护照适用性自查器（中文版）**：https://www.szboran.cn/battery-passport-checker/
+- **30 秒免注册欧盟电池护照适用性自查器（中文版）**：https://www.szboran.cn/guide/battery-passport-checker/
 - **欧洲 25 国 EPR（包装法 / WEEE / 电池法）申报周期与下号时效速查**：https://www.szboran.cn/guide/eu-epr-25-countries-packaging-weee-battery-compliance-matrix-guide/
 - **柏然跨境合规 MCP（13 项免密钥工具，支持 Claude / Cursor / WorkBuddy）**：https://www.szboran.cn/tools/mcp/
